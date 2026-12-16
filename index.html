@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P.A.L.</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png">
+<style>
+body{background:#09162a;color:#eff8ff;font:17px/1.5 system-ui;margin:0 auto;padding:42px 22px;max-width:470px}
+header{display:flex;align-items:center;gap:14px;font-weight:800;letter-spacing:3px}img{border-radius:14px}
+h1{font-size:34px;letter-spacing:-1px;margin:36px 0 12px}section{background:#142743;border:1px solid #28405f;padding:20px;border-radius:22px;margin:16px 0}
+p,small{color:#bdcee3}button,a{font:inherit;font-weight:650;display:block;text-align:center;padding:14px;border:none;border-radius:15px;text-decoration:none;background:#79efd2;color:#09203a;box-sizing:border-box;width:100%;margin:12px 0}
+a{background:#203b60;color:white}strong{font-size:42px;color:#79efd2}div{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #304762}button:disabled{opacity:.55}[hidden]{display:none}
+</style>
+<header><img src="icon.png" width="54" alt="">P.A.L.</header>
+<h1>Ma boîte mail</h1><small>Paris · Contrôles prévus à 8 h, 13 h et 18 h</small>
+<section id="report">Aucun bilan reçu pour le moment.</section>
+<a href="https://www.icloud.com/mail/">Ouvrir Mail iCloud ↗</a>
+<section><b>Notifications</b><p id="statusBox" role="status">Dans Safari, touchez Partager puis Sur l’écran d’accueil. Ouvrez ensuite P.A.L. depuis son icône.</p>
+<button hidden id="enable">Autoriser les notifications</button><button hidden id="copyKey">Copier le code privé</button></section>
+<small>Lecture seule · Les estimations par mots-clés peuvent être inexactes. Le dernier bilan reste sur cet appareil.</small>
+<script src="app.js"></script></html>
